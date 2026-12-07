@@ -6,3 +6,4 @@
 - patch 5 — caracara gungnir — sort spectrum
 - patch 6 — caracara gungnir — sort spectrum
 - patch 7 — caracara gungnir — sort spectrum
+- patch 8 — caracara gungnir — sort spectrum
