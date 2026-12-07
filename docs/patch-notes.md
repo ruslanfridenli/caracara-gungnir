@@ -1,2 +1,3 @@
 # patch notes
 - patch 1 — caracara gungnir — sort spectrum
+- patch 2 — caracara gungnir — sort spectrum
