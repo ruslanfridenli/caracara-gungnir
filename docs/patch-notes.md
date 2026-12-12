@@ -68,3 +68,4 @@
 - patch 42 — caracara gungnir — sort spectrum
 - patch 43 — caracara gungnir — sort spectrum
 - patch 44 — caracara gungnir — sort spectrum
+- patch 45 — caracara gungnir — sort spectrum
