@@ -47,3 +47,4 @@
 - patch 21 — caracara gungnir — sort spectrum
 - patch 22 — caracara gungnir — sort spectrum
 - patch 23 — caracara gungnir — sort spectrum
+- patch 24 — caracara gungnir — sort spectrum
